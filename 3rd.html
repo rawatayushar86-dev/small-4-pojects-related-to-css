@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .wrapper{
+        overflow: hidden;
+        background-color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+    }
+    .card{
+        width: 560px;
+        height: 380px;
+        position: relative;
+  border-radius: 20px;
+
+        box-shadow: 10px 10px 15px rgba( 0 , 0 , 0 , 0.5);
+        
+    }
+    img{
+        border-radius: 20px;
+        width: 100%;
+        height: 100%;
+        object-fit: cover ;
+        
+    }
+    h2{
+        position: absolute;
+       bottom: 100px;
+        left: 20px;
+        color: white;
+    }
+    p{
+        position: absolute;
+        bottom: 30px;
+        left: 20px;
+        color: white;
+    }
+    .overlay{
+        position: absolute;
+        width: 100%;
+        height: 40%;
+       bottom: 0;
+       left: 0;
+       background: rgba( 0 , 0 , 0 , 0.5);
+    }
+
+</style>
+<body>
+    <div class="wrapper">
+        <div class="card">
+            <div class="overlay"></div>
+            <img 
+            src="https://imgs.search.brave.com/Lm8sR8pqhVa25YYWdxUr5OLq2wlTxJHesi1JLAoPdcE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wMjUv/Mjg4LzExMC9zbWFs/bC9yZXRyb3dhdmUt/Y2FyLWFpLWdlbmVy/YXRlZC1waG90by5q/cGc">
+            <h2> Card Title </h2>
+            <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam quod, voluptate, quia, voluptates quae voluptatibus quibusdam voluptatum quos quas quidem quia voluptates quae voluptatibus voluptatum quos quas quidem quia</p>
+        </div>
+        
+    </div>
+</body>
+</html>
